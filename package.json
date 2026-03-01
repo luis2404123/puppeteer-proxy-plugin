@@ -1,0 +1,62 @@
+{
+  "name": "puppeteer-proxy-plugin",
+  "version": "1.0.0",
+  "description": "Seamless proxy integration for Puppeteer and Playwright with automatic rotation, health checking, and per-page proxy assignment.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "puppeteer",
+    "playwright",
+    "proxy",
+    "proxy-rotation",
+    "proxy-pool",
+    "web-scraping",
+    "browser-automation",
+    "socks5",
+    "http-proxy",
+    "proxy-chain"
+  ],
+  "author": "BirdProxies <support@birdproxies.com> (https://birdproxies.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/birdproxies/puppeteer-proxy-plugin.git"
+  },
+  "homepage": "https://github.com/birdproxies/puppeteer-proxy-plugin#readme",
+  "bugs": {
+    "url": "https://github.com/birdproxies/puppeteer-proxy-plugin/issues"
+  },
+  "dependencies": {
+    "proxy-chain": "^2.5.0",
+    "socks-proxy-agent": "^8.0.0"
+  },
+  "peerDependencies": {
+    "puppeteer": ">=19.0.0",
+    "playwright": ">=1.30.0"
+  },
+  "peerDependenciesMeta": {
+    "puppeteer": {
+      "optional": true
+    },
+    "playwright": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
